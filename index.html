@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080810">
+  <meta name="description" content="OneZ Developers — Everything. Under One Z. Premium web design and development.">
+  <title>OneZ Developers | Everything. Under One Z.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+  <div class="mouse-light" id="mouseLight"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <div class="announcement">
+    <span class="announcement-dot"></span>
+    <span>Creative digital experiences. Built with purpose.</span>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <a href="#home" class="brand">
+      <img src="https://res.cloudinary.com/kiaeejek/image/upload/v1796521780/Neon_Onez_Developers_Badge.png" alt="OneZ Developers logo">
+      <span>ONEZ<span class="brand-accent">.</span></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#portfolio" class="nav-link">Portfolio</a>
+      <a href="#process" class="nav-link">Process</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="theme-control">
+        <button class="theme-button" id="themeButton" aria-label="Change website theme">
+          <i data-lucide="palette"></i>
+          <span>Theme</span>
+        </button>
+
+        <div class="lamp" id="lamp">
+          <div class="lamp-shade"></div>
+          <div class="lamp-bulb" id="lampBulb"></div>
+          <div class="lamp-cord" id="lampCord">
+            <span class="lamp-pull" id="lampPull" title="Pull to change theme"></span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#contact" class="header-cta">Let's Talk <i data-lucide="arrow-up-right"></i></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-content">
+        <div class="eyebrow reveal"><span></span> INDEPENDENT DIGITAL STUDIO</div>
+        <h1 class="hero-title reveal">
+          We build digital<br>
+          experiences that<br>
+          <span class="gradient-text">move you forward.</span>
+        </h1>
+        <p class="hero-description reveal">
+          We transform ideas into meaningful digital experiences through
+          thoughtful design, modern technology and creative development.
+        </p>
+        <div class="hero-buttons reveal">
+          <a href="#portfolio" class="btn btn-primary">Explore Our Work <i data-lucide="arrow-up-right"></i></a>
+          <a href="#contact" class="btn btn-outline">Start a Project <i data-lucide="move-up-right"></i></a>
+        </div>
+        <div class="hero-meta reveal">
+          <span><i data-lucide="sparkles"></i> Design-led development</span>
+          <span><i data-lucide="globe"></i> Working worldwide</span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+        <div class="hero-glass">
+          <img src="https://res.cloudinary.com/kiaeejek/image/upload/v1796521780/Neon_Onez_Developers_Badge.png" alt="OneZ Developers emblem">
+          <span class="hero-glass-label">EVERYTHING.</span>
+          <strong>UNDER ONE Z.</strong>
+          <div class="hero-glass-bottom"><span></span> DIGITAL CREATIVITY STUDIO</div>
+        </div>
+        <div class="floating-chip chip-top"><i data-lucide="code-2"></i> Development</div>
+        <div class="floating-chip chip-bottom"><i data-lucide="palette"></i> Creative Design</div>
+      </div>
+      <div class="hero-scroll"><span></span> SCROLL TO EXPLORE</div>
+    </section>
+
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>DESIGN WITH PURPOSE ✳</span><span>BUILD WITH PASSION ✳</span>
+        <span>CREATE WITH ONE Z ✳</span><span>DESIGN WITH PURPOSE ✳</span>
+        <span>BUILD WITH PASSION ✳</span><span>CREATE WITH ONE Z ✳</span>
+      </div>
+    </div>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading reveal">
+        <span class="eyebrow">01 / WHO WE ARE</span>
+        <h2>Ideas deserve<br><span class="gradient-text">great execution.</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p class="large-copy">OneZ Developers is a creative web development studio focused on building modern, responsive and memorable digital experiences.</p>
+          <p>From business websites to e-commerce experiences, we bring design and technology together to help brands build a stronger online presence.</p>
+          <a href="#contact" class="text-link">Let's create something meaningful <i data-lucide="arrow-up-right"></i></a>
+        </div>
+        <div class="founder-card reveal">
+          <div class="founder-image-wrap">
+            <img src="https://res.cloudinary.com/kiaeejek/image/upload/v1796745507/Untitled_Design.png" alt="Izhan Ali, founder of OneZ Developers">
+          </div>
+          <div class="founder-info">
+            <span>FOUNDER & DEVELOPER</span>
+            <h3>Izhan Ali</h3>
+            <p>Turning creative ideas into digital reality.</p>
+          </div>
+          <span class="founder-mark">ONEZ.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="section-heading reveal">
+        <span class="eyebrow">02 / WHAT WE DO</span>
+        <h2>Digital solutions.<br><span class="gradient-text">Real possibilities.</span></h2>
+      </div>
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <span class="service-number">01</span>
+          <i data-lucide="monitor" class="service-icon"></i>
+          <h3>Website Development</h3>
+          <p>Modern, responsive websites designed to make your brand stand out.</p>
+          <span class="service-arrow"><i data-lucide="arrow-up-right"></i></span>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-number">02</span>
+          <i data-lucide="shopping-bag" class="service-icon"></i>
+          <h3>E-commerce Development</h3>
+          <p>Beautiful online stores built for smooth shopping experiences.</p>
+          <span class="service-arrow"><i data-lucide="arrow-up-right"></i></span>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-number">03</span>
+          <i data-lucide="layers" class="service-icon"></i>
+          <h3>Website Redesign</h3>
+          <p>Give your existing website a fresh, polished and modern identity.</p>
+          <span class="service-arrow"><i data-lucide="arrow-up-right"></i></span>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-number">04</span>
+          <i data-lucide="search-check" class="service-icon"></i>
+          <h3>SEO & Optimization</h3>
+          <p>Improve website performance, structure and search visibility.</p>
+          <span class="service-arrow"><i data-lucide="arrow-up-right"></i></span>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-number">05</span>
+          <i data-lucide="smartphone" class="service-icon"></i>
+          <h3>Responsive Design</h3>
+          <p>Consistent and comfortable experiences across screen sizes.</p>
+          <span class="service-arrow"><i data-lucide="arrow-up-right"></i></span>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-number">06</span>
+          <i data-lucide="settings" class="service-icon"></i>
+          <h3>Maintenance & Support</h3>
+          <p>Ongoing improvements to keep your website reliable and updated.</p>
+          <span class="service-arrow"><i data-lucide="arrow-up-right"></i></span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section portfolio-section" id="portfolio">
+      <div class="section-heading portfolio-heading reveal">
+        <span class="eyebrow">03 / SELECTED WORK</span>
+        <h2>Made to stand out.<br><span class="gradient-text">Built to be remembered.</span></h2>
+        <p>Explore a selection of website concepts and digital experiences.</p>
+      </div>
+
+      <div class="portfolio-stack" id="portfolioStack">
+        <article class="project-card project-one">
+          <div class="project-image-frame">
+            <img src="https://res.cloudinary.com/kiaeejek/image/upload/v1796523245/WhatsApp_Image_2026-12-06_at_7.05.03_AM.jpg" alt="Rangravish website concept">
+          </div>
+          <div class="project-info">
+            <div><span class="project-category">01 / BRAND WEBSITE CONCEPT</span><h3>Rangravish</h3><p>A colorful and expressive brand experience.</p></div>
+            <a href="https://rangravishsampledemo.izhanaliizhanali73.workers.dev/" target="_blank" rel="noopener noreferrer" aria-label="View Rangravish project"><i data-lucide="arrow-up-right"></i></a>
+          </div>
+        </article>
+
+        <article class="project-card project-two">
+          <div class="project-image-frame">
+            <img src="https://res.cloudinary.com/kiaeejek/image/upload/v1796523261/WhatsApp_Image_2026-12-06_at_7.11.03_AM.jpg" alt="Automotive website concept">
+          </div>
+          <div class="project-info">
+            <div><span class="project-category">02 / AUTOMOTIVE WEBSITE CONCEPT</span><h3>Automotive</h3><p>A bold digital showcase for automotive brands.</p></div>
+            <a href="https://square-king-93d5.izhanaliizhanali73.workers.dev/" target="_blank" rel="noopener noreferrer" aria-label="View Automotive project"><i data-lucide="arrow-up-right"></i></a>
+          </div>
+        </article>
+
+        <article class="project-card project-three">
+          <div class="project-image-frame">
+            <img src="https://res.cloudinary.com/kiaeejek/image/upload/v1796523273/WhatsApp_Image_2026-12-06_at_7.12.31_AM.jpg" alt="Zara fashion store concept">
+          </div>
+          <div class="project-info">
+            <div><span class="project-category">03 / FASHION STORE CONCEPT</span><h3>Zara Fashion Store</h3><p>A refined shopping experience with a fashion-first look.</p></div>
+            <a href="https://zarawebsitsample.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="View Zara project"><i data-lucide="arrow-up-right"></i></a>
+          </div>
+        </article>
+
+        <article class="project-card project-four">
+          <div class="project-image-frame">
+            <img src="https://res.cloudinary.com/kiaeejek/image/upload/v1796523284/WhatsApp_Image_2026-12-06_at_7.13.20_AM.jpg" alt="Flora by Janvi website concept">
+          </div>
+          <div class="project-info">
+            <div><span class="project-category">04 / FLORAL BRAND CONCEPT</span><h3>Flora by Janvi</h3><p>A graceful online identity inspired by nature.</p></div>
+            <a href="https://florabyjanvisample.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="View Flora project"><i data-lucide="arrow-up-right"></i></a>
+          </div>
+        </article>
+
+        <article class="project-card project-five">
+          <div class="project-image-frame">
+            <img src="https://res.cloudinary.com/kiaeejek/image/upload/v1796780377/WhatsApp_Image_2026-12-09_at_6.07.53_AM.jpg" alt="ShopNova e-commerce concept">
+          </div>
+          <div class="project-info">
+            <div><span class="project-category">05 / E-COMMERCE CONCEPT</span><h3>ShopNova</h3><p>A modern storefront with a clean shopping journey.</p></div>
+            <a href="https://shopnova-5rd.pages.dev/" target="_blank" rel="noopener noreferrer" aria-label="View ShopNova project"><i data-lucide="arrow-up-right"></i></a>
+          </div>
+        </article>
+      </div>
+      <p class="portfolio-hint"><i data-lucide="mouse"></i> KEEP SCROLLING — EACH PROJECT TAKES THE SPOTLIGHT</p>
+    </section>
+
+    <section class="section why-section">
+      <div class="section-heading reveal">
+        <span class="eyebrow">04 / THE ONEZ DIFFERENCE</span>
+        <h2>Not just websites.<br><span class="gradient-text">Digital experiences.</span></h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-item reveal"><span>01</span><h3>Thoughtful Design</h3><p>Every detail has a purpose, from layout to interaction.</p></div>
+        <div class="why-item reveal"><span>02</span><h3>Modern Technology</h3><p>Built with a focus on performance and usability.</p></div>
+        <div class="why-item reveal"><span>03</span><h3>Responsive First</h3><p>Experiences that adapt naturally to every device.</p></div>
+        <div class="why-item reveal"><span>04</span><h3>Clear Communication</h3><p>A collaborative process with clarity at every step.</p></div>
+      </div>
+    </section>
+
+    <section class="section process-section" id="process">
+      <div class="section-heading reveal">
+        <span class="eyebrow">05 / HOW WE WORK</span>
+        <h2>From first idea<br><span class="gradient-text">to final launch.</span></h2>
+      </div>
+      <div class="process-timeline">
+        <div class="process-step reveal"><span>01</span><h3>Discover</h3><p>We understand your goals, audience and vision.</p></div>
+        <div class="process-step reveal"><span>02</span><h3>Design</h3><p>We shape the structure and visual direction.</p></div>
+        <div class="process-step reveal"><span>03</span><h3>Develop</h3><p>We bring the experience to life with clean code.</p></div>
+        <div class="process-step reveal"><span>04</span><h3>Launch</h3><p>We test, refine and prepare your website to go live.</p></div>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="contact-main reveal">
+        <span class="eyebrow">06 / HAVE A PROJECT IN MIND?</span>
+        <h2>Let's make<br><span class="gradient-text">it happen.</span></h2>
+        <p>Have an idea, a business or a project that needs a digital home? We'd love to hear from you.</p>
+        <a class="btn btn-primary contact-email" href="#onezContactModal" id="openContactForm">Start a Conversation <i data-lucide="arrow-up-right"></i></a>
+      </div>
+
+      <div class="contact-side reveal">
+    <div class="contact-detail">
+     <span>EMAIL US</span>
+     <a href="https://mail.google.com/mail/?view=cm&fs=1&to=onezdevlopers@gmail.com"
+       target="_blank"
+       rel="noopener noreferrer">onezdevlopers@gmail.com</a>
+    </div>
+    <div class="contact-detail">
+    <span>BASED IN</span>
+    <strong>Working Worldwide</strong>
+  </div>
+     </div>
+
+      <div class="get-in-touch reveal">
+        <div class="get-in-touch-title">
+          <span class="eyebrow">STAY CONNECTED</span>
+          <h3>GET IN TOUCH<span class="gradient-text">.</span></h3>
+          <p>Follow our journey and explore more of our work.</p>
+        </div>
+        <div class="contact-socials">
+          <a class="social-icon facebook" href="https://www.facebook.com/profile.php?id=61597356089561" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i data-lucide="facebook"></i><span>Facebook</span></a>
+          <a class="social-icon instagram" href="https://www.instagram.com/onez_devlopers/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i data-lucide="instagram"></i><span>Instagram</span></a>
+          <a class="social-icon tiktok" href="https://www.tiktok.com/@onezdevlopers" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i data-lucide="music-2"></i><span>TikTok</span></a>
+          <a class="social-icon x-social" href="https://x.com/OneZdevlopers" target="_blank" rel="noopener noreferrer" aria-label="X"><i data-lucide="twitter"></i><span> X</span></a>
+          <a class="social-icon threads" href="https://www.threads.com/@onez_devlopers" target="_blank" rel="noopener noreferrer" aria-label="Threads"><i data-lucide="at-sign"></i><span>Threads</span></a>
+          <a class="social-icon quora" href="https://www.quora.com/profile/OneZdevlopers" target="_blank" rel="noopener noreferrer" aria-label="Quora"><i data-lucide="book-open"></i><span>Quora</span></a>
+          <a class="social-icon github" href="https://github.com/onezdevelopers-byte" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i data-lucide="github"></i><span>GitHub</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a href="#home" class="brand footer-brand">
+        <img src="https://res.cloudinary.com/kiaeejek/image/upload/v1796521780/Neon_Onez_Developers_Badge.png" alt="OneZ Developers">
+        <span>ONEZ<span class="brand-accent">.</span></span>
+      </a>
+      <p>Everything. Under One Z.</p>
+      <a href="#home" class="back-top" id="floatingTop">Back to top <i data-lucide="arrow-up"></i></a>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="currentYear"></span> OneZ Developers. All rights reserved.</span>
+      <span>Designed & developed by <strong>Izhan Ali</strong></span>
+    </div>
+  </footer>
+
+
+  <!-- Start a Conversation popup: only affects the contact button -->
+  <style>
+    #onezContactModal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: rgba(5, 5, 12, .82);
+      backdrop-filter: blur(12px);
+    }
+    #onezContactModal.onez-modal-open { display: flex; }
+    .onez-modal-panel {
+      position: relative;
+      width: min(100%, 520px);
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 34px;
+      border: 1px solid rgba(160, 110, 255, .35);
+      border-radius: 22px;
+      background: #111018;
+      color: #fff;
+      box-shadow: 0 20px 80px rgba(120, 60, 255, .22);
+      animation: onezModalIn .25s ease both;
+    }
+    @keyframes onezModalIn {
+      from { opacity: 0; transform: translateY(14px) scale(.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .onez-modal-close {
+      position: absolute;
+      top: 12px;
+      right: 17px;
+      border: 0;
+      background: transparent;
+      color: #fff;
+      font-size: 30px;
+      line-height: 1;
+      cursor: pointer;
+    }
+    .onez-modal-panel h2 {
+      margin: 0 35px 8px 0;
+      color: #fff;
+      font: 700 28px/1.2 "Space Grotesk", sans-serif;
+    }
+    .onez-modal-intro {
+      margin: 0 0 22px;
+      color: #aaa;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    .onez-modal-panel label {
+      display: block;
+      margin: 15px 0 7px;
+      color: #c8a9ff;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    .onez-modal-panel input,
+    .onez-modal-panel select,
+    .onez-modal-panel textarea {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      padding: 13px 14px;
+      border: 1px solid #37313f;
+      border-radius: 10px;
+      outline: none;
+      background: #1c1923;
+      color: #fff;
+      font: inherit;
+      font-size: 14px;
+    }
+    .onez-modal-panel input:focus,
+    .onez-modal-panel select:focus,
+    .onez-modal-panel textarea:focus {
+      border-color: #a36bff;
+      box-shadow: 0 0 0 3px rgba(163, 107, 255, .12);
+    }
+    .onez-modal-panel select option { background: #1c1923; color: #fff; }
+    .onez-modal-panel textarea { min-height: 105px; resize: vertical; }
+    .onez-modal-submit {
+      width: 100%;
+      margin-top: 20px;
+      padding: 14px 18px;
+      border: 0;
+      border-radius: 10px;
+      background: linear-gradient(100deg, #7138d8, #a65cff);
+      color: #fff;
+      font: 700 14px "DM Sans", sans-serif;
+      cursor: pointer;
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .onez-modal-submit:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(140, 70, 255, .3);
+    }
+    @media (max-width: 520px) {
+      .onez-modal-panel { padding: 27px 20px 22px; }
+      .onez-modal-panel h2 { font-size: 24px; }
+    }
+  </style>
+
+  <div id="onezContactModal" aria-hidden="true">
+    <div class="onez-modal-panel" role="dialog" aria-modal="true" aria-labelledby="onezModalTitle">
+      <button type="button" class="onez-modal-close" id="closeContactForm" aria-label="Close form">&times;</button>
+      <h2 id="onezModalTitle">Start a Conversation</h2>
+      <p class="onez-modal-intro">Tell us about your project. Let's build something amazing.</p>
+
+      <form action="https://formsubmit.co/onezdevlopers@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New Project Inquiry - OneZ Developers">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+        <label for="onezClientName">YOUR NAME</label>
+        <input id="onezClientName" type="text" name="Name" placeholder="Enter your name" autocomplete="name" required>
+
+        <label for="onezClientEmail">EMAIL ADDRESS</label>
+        <input id="onezClientEmail" type="email" name="Email" placeholder="Enter your email address" autocomplete="email" required>
+
+        <label for="onezProjectType">PROJECT TYPE</label>
+        <select id="onezProjectType" name="Project Type" required>
+          <option value="">Select project type</option>
+          <option>Website Development</option>
+          <option>E-commerce Website</option>
+          <option>WordPress Website</option>
+          <option>Website Redesign</option>
+          <option>SEO & Optimization</option>
+          <option>Other</option>
+        </select>
+
+        <label for="onezProjectBudget">PROJECT BUDGET</label>
+        <select id="onezProjectBudget" name="Project Budget">
+          <option value="">Select your budget</option>
+          <option>Under $300</option>
+          <option>$300 - $500</option>
+          <option>$500 - $1,000</option>
+          <option>$1,000+</option>
+          <option>Not decided yet</option>
+        </select>
+
+        <label for="onezProjectMessage">PROJECT DETAILS</label>
+        <textarea id="onezProjectMessage" name="Message" placeholder="Tell us about your project..." required></textarea>
+
+        <button type="submit" class="onez-modal-submit">SEND MESSAGE ↗</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      const modal = document.getElementById("onezContactModal");
+      const openButton = document.getElementById("openContactForm");
+      const closeButton = document.getElementById("closeContactForm");
+
+      if (!modal || !openButton || !closeButton) return;
+
+      const openModal = (event) => {
+        event.preventDefault();
+        modal.classList.add("onez-modal-open");
+        modal.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+        closeButton.focus();
+      };
+
+      const closeModal = () => {
+        modal.classList.remove("onez-modal-open");
+        modal.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+        openButton.focus();
+      };
+
+      openButton.addEventListener("click", openModal);
+      closeButton.addEventListener("click", closeModal);
+
+      modal.addEventListener("click", (event) => {
+        if (event.target === modal) closeModal();
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && modal.classList.contains("onez-modal-open")) {
+          closeModal();
+        }
+      });
+    })();
+  </script>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

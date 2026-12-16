@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://res.cloudinary.com/kiaeejek/image/upload/v1796521780/Neon_Onez_Developers_Badge.png" width="190" alt="OneZ Developers">
+<img src="https://res.cloudinary.com/kiaeejek/image/upload/v1796521780/Neon_Onez_Developers_Badge.png" width="220" alt="OneZ Developers Logo">
 
 # ONEZ DEVELOPERS
 
@@ -8,20 +8,12 @@
 
 **BUILDING DIGITAL EXPERIENCES THAT MAKE AN IMPACT.**
 
-<br>
+[![LIVE PORTFOLIO](https://img.shields.io/badge/EXPLORE_LIVE_PORTFOLIO-9B5CFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://onezdevlopersportfolio.pages.dev/)
+[![GITHUB](https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/onezdevlopers-byte)
 
-<a href="https://onezdevlopersportfolio.pages.dev/">
-<img src="https://img.shields.io/badge/EXPLORE_LIVE_PORTFOLIO-9B5CFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio">
-</a>
-<a href="https://github.com/onezdevelopers-byte">
-<img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/STATUS-LIVE-9B5CFF?style=flat-square">
-<img src="https://img.shields.io/badge/DESIGN-PREMIUM-111111?style=flat-square">
-<img src="https://img.shields.io/badge/EXPERIENCE-RESPONSIVE-9B5CFF?style=flat-square">
+![Status](https://img.shields.io/badge/STATUS-LIVE-9B5CFF?style=flat-square)
+![Design](https://img.shields.io/badge/DESIGN-PREMIUM-111111?style=flat-square)
+![Responsive](https://img.shields.io/badge/EXPERIENCE-RESPONSIVE-9B5CFF?style=flat-square)
 
 </div>
 
@@ -29,146 +21,194 @@
 
 <div align="center">
 
-## ◈ THE DIGITAL EXPERIENCE
+# ◈ EXPERIENCE THE DIFFERENCE
 
-**One portfolio. Three visual identities. One powerful experience.**
-
-A modern digital presence designed to showcase creativity, technology, and the possibilities of web development.
+**One Portfolio. Three Visual Identities. One Powerful Experience.**
 
 </div>
 
-## ✦ EXPLORE THE THREE THEMES
+## ✦ THREE THEMES. ONE IDENTITY.
 
-### 01 — NEON PURPLE
+### 🟣 NEON PURPLE
 
-<img src="https://res.cloudinary.com/kiaeejek/image/upload/v1796862058/WhatsApp_Image_2026-12-10_at_5.19.20_AM.jpg" width="100%" alt="OneZ Developers Purple Theme">
+<img src="https://res.cloudinary.com/durs3hux/image/upload/v1797463088/0157a95c-1afc-4362-80d6-560c8e3dbc28.jpg" width="100%" alt="OneZ Neon Purple Theme">
 
-### 02 — PURE WHITE
+### ⚪ PURE WHITE
 
-<img src="https://res.cloudinary.com/kiaeejek/image/upload/v1796862066/WhatsApp_Image_2026-12-10_at_5.18.51_AM.jpg" width="100%" alt="OneZ Developers White Theme">
+<img src="https://res.cloudinary.com/durs3hux/image/upload/v1797463080/45166422-cd08-40dc-a443-1551e8486eba.jpg" width="100%" alt="OneZ Pure White Theme">
 
-### 03 — DEEP BLACK
+### ⚫ DEEP BLACK
 
-<img src="https://res.cloudinary.com/kiaeejek/image/upload/v1796862076/WhatsApp_Image_2026-12-10_at_5.17.44_AM.jpg" width="100%" alt="OneZ Developers Black Theme">
+<img src="https://res.cloudinary.com/durs3hux/image/upload/v1797463025/69ffb2b9-cf1e-43e0-86d0-3befe24d0d5e.jpg" width="100%" alt="OneZ Deep Black Theme">
 
 ---
 
 <div align="center">
 
-## ✧ BUILT TO IMPRESS
+# ✧ DESIGNED TO IMPRESS
 
-*Not just a portfolio. An interactive showcase.*
+*More than a website. An interactive digital experience.*
 
 </div>
+
+## ◈ THE EXPERIENCE
 
 | FEATURE | EXPERIENCE |
-|:---|:---|
-| ◈ Multi-theme interface | Purple, White & Black |
-| ◈ Interactive lamp control | Draggable pull-cord interaction |
-| ◈ Dynamic spotlight | Mouse-following visual effect |
-| ◈ Smooth animations | Premium interactive elements |
-| ◈ Responsive layout | Desktop, tablet & mobile |
-| ◈ Project showcase | Animated portfolio presentation |
-| ◈ Contact experience | Integrated popup contact form |
-| ◈ Social integration | Direct agency connections |
+|---|---|
+| ◈ Multi-theme system | Purple, White & Black |
+| ◈ 3D Hero | Three.js powered visuals |
+| ◈ MSCURSOR | Custom animated cursor |
+| ◈ Dynamic Spotlight | Mouse-following lighting |
+| ◈ Interactive Lamp | Draggable lamp control |
+| ◈ Jelly Footer | Liquid-style animation |
+| ◈ Smooth Motion | Interactive transitions |
+| ◈ Responsive Design | Desktop, Tablet & Mobile |
+| ◈ Contact Experience | Integrated contact popup |
 
-## ◈ WHAT WE DO
+## ✦ EXPLORE OUR PROJECTS
 
-<div align="center">
+**Discover our website concepts and live demonstrations.**
 
-| DIGITAL SERVICES | OUR FOCUS |
-|:---|:---|
-| Website Development | Modern & custom websites |
-| E-commerce Development | Online stores & shopping experiences |
-| WordPress Development | Flexible business websites |
-| Shopify Development | E-commerce solutions |
-| Website Redesign | Modern visual transformations |
-| Responsive Design | Seamless cross-device experiences |
-| SEO & Optimization | Website performance improvements |
-| Maintenance | Ongoing website support |
+<table>
+<tr>
+<td width="50%" align="center">
 
-</div>
+### RANGRAVISH
 
-## ✦ SELECTED WEBSITE CONCEPTS
+<img src="https://placehold.co/600x350/11111d/c49aff?text=RANGRAVISH" width="100%" alt="Rangravish preview">
 
-**A collection of creative website concepts and demonstrations.**
+[**LIVE DEMO ↗**](https://rangravishsampledemo.izhanaliizhanali73.workers.dev/)
 
-| PROJECT | CATEGORY | LIVE PREVIEW |
-|:---|:---|:---|
-| Rangravish | Website Concept | [Explore ↗](https://rangravishsampledemo.izhanaliizhanali73.workers.dev/) |
-| Automotive | Automotive Concept | [Explore ↗](https://square-king-93d5.izhanaliizhanali73.workers.dev/) |
-| Zara Fashion Store | Fashion E-commerce | [Explore ↗](https://zarawebsitsample.netlify.app/) |
-| Flora by Janvi | Floral E-commerce | [Explore ↗](https://florabyjanvisample.netlify.app/) |
-| ShopNova | E-commerce Concept | [Explore ↗](https://shopnova-5rd.pages.dev/) |
-| Ember Coffee | Coffee Website Concept | [Explore ↗](https://ember-coffee-1tv.pages.dev/) |
+</td>
+<td width="50%" align="center">
+
+### AUTOMOTIVE
+
+<img src="https://placehold.co/600x350/11111d/c49aff?text=AUTOMOTIVE" width="100%" alt="Automotive preview">
+
+[**LIVE DEMO ↗**](https://square-king-93d5.izhanaliizhanali73.workers.dev/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+### ZARA FASHION STORE
+
+<img src="https://placehold.co/600x350/11111d/c49aff?text=ZARA+FASHION" width="100%" alt="Zara Fashion preview">
+
+[**LIVE DEMO ↗**](https://zarawebsitsample.netlify.app/)
+
+</td>
+<td width="50%" align="center">
+
+### FLORA BY JANVI
+
+<img src="https://placehold.co/600x350/11111d/c49aff?text=FLORA+BY+JANVI" width="100%" alt="Flora by Janvi preview">
+
+[**LIVE DEMO ↗**](https://florabyjanvisample.netlify.app/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+### SHOPNOVA
+
+<img src="https://placehold.co/600x350/11111d/c49aff?text=SHOPNOVA" width="100%" alt="ShopNova preview">
+
+[**LIVE DEMO ↗**](https://shopnova-5rd.pages.dev/)
+
+</td>
+<td width="50%" align="center">
+
+### THE GRAND ESTATE
+
+<img src="https://placehold.co/600x350/11111d/c49aff?text=THE+GRAND+ESTATE" width="100%" alt="The Grand Estate preview">
+
+[**LIVE DEMO ↗**](https://the-grand-estate.pages.dev/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+### EMBER COFFEE
+
+<img src="https://placehold.co/600x350/11111d/c49aff?text=EMBER+COFFEE" width="100%" alt="Ember Coffee preview">
+
+[**LIVE DEMO ↗**](https://00fbee20.ember-coffee-1tv.pages.dev/)
+
+</td>
+<td width="50%" align="center">
+
+### YOUR NEXT PROJECT
+
+<img src="https://placehold.co/600x350/11111d/c49aff?text=LET%27S+BUILD+TOGETHER" width="100%" alt="Your next project">
+
+[**START A PROJECT ↗**](mailto:onezdevlopers@gmail.com)
+
+</td>
+</tr>
+</table>
 
 <sub>All listed projects are portfolio concepts and demonstrations.</sub>
 
 ---
 
-## ◈ TECHNOLOGY STACK
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,cloudflare,git,github,vscode" alt="Technology Stack">
+# ◈ WHAT WE BUILD
 
 </div>
 
-| TECHNOLOGY | APPLICATION |
-|:---|:---|
-| HTML5 | Semantic website structure |
-| CSS3 | Styling, responsive layouts & animations |
-| JavaScript | Interactive functionality |
-| Cloudflare Pages | Portfolio deployment |
-| Cloudinary | Image asset hosting |
-| Git & GitHub | Source control & project showcase |
-
-## ✧ PROJECT ARCHITECTURE
-
-```text
-ONEZ-DEVELOPERS-PORTFOLIO/
-│
-├── index.html
-├── README.md
-│
-├── assets/
-│   ├── images/
-│   └── icons/
-│
-├── css/
-│   └── style.css
-│
-└── js/
-    └── script.js
-```
+| SERVICE | SOLUTIONS |
+|---|---|
+| Website Development | Custom Business Websites |
+| WordPress | Professional WordPress Solutions |
+| Shopify | E-commerce Development |
+| Online Stores | Complete Shopping Experiences |
+| Website Redesign | Modern UI & UX |
+| SEO | Search Optimization |
+| Maintenance | Website Support |
 
 ---
 
 <div align="center">
 
-## ◈ MEET THE FOUNDER
+# ✧ TECHNOLOGY POWERING ONEZ
 
-<img src="https://res.cloudinary.com/kiaeejek/image/upload/v1796745507/Untitled_Design.png" width="145" alt="Izhan Ali" style="border-radius:50%;">
+<img src="https://skillicons.dev/icons?i=html,css,js,threejs,cloudflare,git,github,vscode" alt="Technology Stack">
 
-### IZHAN ALI
-
-**Founder & Developer — OneZ Developers**
-
-Building ideas into meaningful digital experiences.
+</div>
 
 ---
 
-## ✦ LET'S BUILD SOMETHING GREAT
+<div align="center">
 
-Have a project in mind? Let's turn your vision into a digital experience.
+# ◈ MEET THE FOUNDER
 
-<a href="https://onezdevlopersportfolio.pages.dev/">
-<img src="https://img.shields.io/badge/VISIT_OUR_PORTFOLIO-9B5CFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Portfolio">
-</a>
+<img src="https://res.cloudinary.com/kiaeejek/image/upload/v1796745507/Untitled_Design.png" width="160" alt="Izhan Ali">
 
-<a href="mailto:onezdevlopers@gmail.com">
-<img src="https://img.shields.io/badge/START_A_PROJECT-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email OneZ Developers">
-</a>
+## IZHAN ALI
+
+**Founder & Developer — OneZ Developers**
+
+Leading a seven-member team, transforming ideas into meaningful digital experiences.
+
+</div>
+
+---
+
+<div align="center">
+
+# ✦ LET'S BUILD SOMETHING GREAT
+
+**Have an idea? Let's turn it into reality.**
+
+[![VISIT PORTFOLIO](https://img.shields.io/badge/VISIT_OUR_PORTFOLIO-9B5CFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://onezdevlopersportfolio.pages.dev/)
+
+[![EMAIL US](https://img.shields.io/badge/START_A_PROJECT-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:onezdevlopers@gmail.com)
 
 **onezdevlopers@gmail.com**
 
@@ -176,14 +216,7 @@ Have a project in mind? Let's turn your vision into a digital experience.
 
 ### CONNECT WITH ONEZ DEVELOPERS
 
-<a href="https://www.facebook.com/profile.php?id=61597356089561">Facebook</a> •
-<a href="https://www.instagram.com/onez_devlopers/">Instagram</a> •
-<a href="https://www.tiktok.com/@onezdevlopers">TikTok</a> •
-<a href="https://x.com/OneZdevlopers">X</a> •
-<a href="https://www.threads.com/@onez_devlopers">Threads</a> •
-<a href="https://www.quora.com/profile/OneZdevlopers">Quora</a>
-
-<br>
+[Facebook](https://www.facebook.com/profile.php?id=61597356089561) • [Instagram](https://www.instagram.com/one.zdevlopers/) • [YouTube](https://www.youtube.com/@oneZdevelopers) • [TikTok](https://www.tiktok.com/@onezdevlopers) • [X](https://x.com/OneZdevlopers) • [Threads](https://www.threads.com/@onez_devlopers) • [Quora](https://www.quora.com/profile/OneZdevlopers) • [GitHub](https://github.com/onezdevlopers-byte)
 
 <img src="https://img.shields.io/badge/ONEZ_DEVELOPERS-EVERYTHING_UNDER_ONE_Z-9B5CFF?style=for-the-badge" alt="OneZ Developers">
 
